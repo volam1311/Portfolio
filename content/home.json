@@ -2,7 +2,7 @@
   "hero": {
     "label": "DATA & SOFTWARE INTEREST",
     "name": "Phuc Lam Vo.",
-    "bio": "I am a developer and analyst who bridges the gap between robust software engineering and data-driven insights. I love taking complex datasets through the entire pipeline from advanced statistical modeling to building the responsive, full-stack applications that bring those insights to life.",
+    "bio": "I am a Computer Science and Data Science student at Queensland University of Technology, passionate about data engineering and software development. I enjoy building efficient data pipelines, designing reliable software systems, and developing full-stack applications that transform complex data into meaningful insights. Through academic projects, research, and hands-on development, I am continuously exploring how data and software engineering can work together to solve real-world problems.",
     "portrait": "portrait.jpg"
   },
   "skillsSection": {
@@ -11,37 +11,23 @@
   "skills": [
     {
       "title": "Languages",
-      "items": ["Python", "R", "JavaScript", "Java", "C#"]
+      "items": ["Python", "SQL", "JavaScript", "Java", "R", "C#"]
     },
     {
-      "title": "Databases",
-      "items": ["MySQL", "Postgres", "MongoDB"]
+      "title": "Data Engineering",
+      "items": ["PostgreSQL", "MySQL", "DuckDB", "Databricks", "dbt", "Airflow", "MongoDB", "Pandas", "NumPy"]
     },
     {
-      "title": "Web Development Frameworks",
-      "items": ["React", "FastAPI", "Express.js"]
+      "title": "Software Engineering",
+      "items": ["React", "FastAPI", "Express.js", "Docker"]
     },
     {
-      "title": "Data Science Libraries",
-      "items": [
-        "PyTorch",
-        "scikit-learn",
-        "NumPy",
-        "Pandas",
-        "HuggingFace"
-      ]
+      "title": "Machine Learning",
+      "items": ["scikit-learn", "PyTorch", "Hugging Face", "OpenAI API"]
     },
     {
-      "title": "Development Tools",
-      "items": ["Marvel App", "GitHub", "Git", "VS Code"]
-    },
-    {
-      "title": "Data Visualization Tools",
-      "items": ["Tableau", "Power BI"]
-    },
-    {
-      "title": "Mathematics",
-      "items": ["Calculus", "Linear Algebra", "Probability", "Statistics"]
+      "title": "Tools",
+      "items": ["Git", "GitHub", "VS Code", "Tableau", "Power BI"]
     }
   ]
 }

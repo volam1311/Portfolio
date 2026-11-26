@@ -1,0 +1,9 @@
+{
+  "id": "personality-quest",
+  "title": "PersonalityQuest",
+  "year": 2026,
+  "category": "Software",
+  "description": "A JavaFX desktop app that turns personal development into archetype-based quests, weekly tasks, and structured reflections, with accounts stored in SQLite.",
+  "tags": ["Java", "JavaFX", "SQLite", "Maven"],
+  "url": "https://github.com/volam1311/PersonalityQuest"
+}
