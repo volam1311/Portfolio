@@ -3,7 +3,7 @@
     "title": "EduTrack",
     "year": 2026,
     "category": "Software",
-    "description": "EduTrack is a software platform that bridges the communication gap between parents and teachers by providing a platform for parents to track their child's progress and for teachers to communicate with parents.",
+    "description": "Parents follow a child's progress and teachers send updates back, in a React and FastAPI app on PostgreSQL, with the CurricuLLM API.",
     "tags": ["React", "FastAPI", "PostgreSQL","CurricuLLM API"],
     "url": "https://github.com/VAHPEM/AI_Parent-Teacher_Bridge/tree/main",
     "work": "https://canva.link/exskjubokx5jnwj"

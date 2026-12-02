@@ -5,17 +5,10 @@
       {
         "id": "qut-bachelor",
         "institution": "Queensland University of Technology",
-        "period": "2025–2028",
+        "period": "2025–Present",
         "qualification": "Bachelor of IT",
         "detail": "Major in Computer Science, Data Science",
-        "metrics": "GPA: 6.938/7.00 · WAM: 90.625/100.00"
-      },
-      {
-        "id": "nguyen-hue",
-        "institution": "Nguyen Hue High School for Gifted Students",
-        "period": "2021–2024",
-        "qualification": "Major in Physics",
-        "detail": null
+        "metrics": "GPA: 6.94/7"
       }
     ]
   },
@@ -24,15 +17,25 @@
     "items": [
       {
         "id": "myres",
-        "role": "MYRES Participant",
-        "organization": "Queensland University of Technology",
-        "period": "June 2026 – August 2026"
+        "role": "Undergraduate Researcher",
+        "organization": "Queensland University of Technology, MY-RES",
+        "period": "June 2026 – August 2026",
+        "points": [
+          "Forecasted standardized mortality ratios in R on a 15-year, 220-site ICU dataset (2M+ observations), comparing ARIMA, Prophet, and ETS with cross-validation.",
+          "Chose quarterly aggregation for the mortality ratio after ADF and KPSS disagreed on stationarity. At that level the variance was stable.",
+          "Built funnel plots with Poisson control limits and trend dashboards that flag outlier ICU sites for mortality monitoring."
+        ]
       },
       {
         "id": "research-student",
-        "role": "Research Student",
+        "role": "Undergraduate Researcher, Statistical Modelling",
         "organization": "Queensland University of Technology",
-        "period": "October 2025 – February 2026"
+        "period": "October 2025 – February 2026",
+        "points": [
+          "Standardised MATLAB processing and model evaluation so the same checks could run across 50+ datasets.",
+          "Judged whether a sampler was reliable from trace plots, convergence metrics, posterior distributions, and effective sample size.",
+          "Built one reproducible pipeline for data preparation, parameter estimation, and comparison across experimental configurations."
+        ]
       }
     ]
   }

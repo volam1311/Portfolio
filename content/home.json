@@ -1,8 +1,8 @@
 {
   "hero": {
-    "label": "DATA & SOFTWARE INTEREST",
+    "label": "DATA & SOFTWARE ENGINEERING",
     "name": "Phuc Lam Vo.",
-    "bio": "I am a Computer Science and Data Science student at Queensland University of Technology, passionate about data engineering and software development. I enjoy building efficient data pipelines, designing reliable software systems, and developing full-stack applications that transform complex data into meaningful insights. Through academic projects, research, and hands-on development, I am continuously exploring how data and software engineering can work together to solve real-world problems.",
+    "bio": "I study Computer Science and Data Science at Queensland University of Technology. I build data pipelines and full-stack apps, including a TMDB warehouse with dbt, DuckDB, and Airflow, and hackathon tools for eye-typing and student learning support. Alongside that, I do undergraduate research on ICU mortality forecasting and statistical modelling.",
     "portrait": "portrait.jpg"
   },
   "skillsSection": {
@@ -11,23 +11,23 @@
   "skills": [
     {
       "title": "Languages",
-      "items": ["Python", "SQL", "JavaScript", "Java", "R", "C#"]
+      "items": ["Python", "SQL", "JavaScript", "Java", "R"]
     },
     {
       "title": "Data Engineering",
-      "items": ["PostgreSQL", "MySQL", "DuckDB", "Databricks", "dbt", "Airflow", "MongoDB", "Pandas", "NumPy"]
+      "items": ["PostgreSQL", "MySQL", "DuckDB", "Databricks", "dbt", "Airflow"]
     },
     {
       "title": "Software Engineering",
       "items": ["React", "FastAPI", "Express.js", "Docker"]
     },
     {
-      "title": "Machine Learning",
-      "items": ["scikit-learn", "PyTorch", "Hugging Face", "OpenAI API"]
+      "title": "AI & Machine Learning",
+      "items": ["scikit-learn", "Pandas", "NumPy", "OpenAI API"]
     },
     {
       "title": "Tools",
-      "items": ["Git", "GitHub", "VS Code", "Tableau", "Power BI"]
+      "items": ["Git", "Power BI"]
     }
   ]
 }

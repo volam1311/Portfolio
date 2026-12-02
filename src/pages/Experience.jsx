@@ -3,7 +3,7 @@ import Container from '../components/ui/Container'
 import PageHero from '../components/ui/PageHero'
 import { IconGraduation, IconBriefcase } from '../components/ui/Icons'
 
-function TimelineItem({ title, subtitle, detail, metrics, period, isLast }) {
+function TimelineItem({ title, subtitle, detail, metrics, points, period, isLast }) {
   return (
     <li className={`relative ${isLast ? '' : 'pb-10 md:pb-12'}`}>
       <div
@@ -23,6 +23,16 @@ function TimelineItem({ title, subtitle, detail, metrics, period, isLast }) {
         )}
         {metrics && (
           <p className="mt-1.5 font-mono text-xs tracking-wide text-muted">{metrics}</p>
+        )}
+        {points?.length > 0 && (
+          <ul className="mt-3 space-y-2">
+            {points.map((point) => (
+              <li key={point} className="flex gap-2.5 text-sm leading-relaxed text-muted">
+                <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" aria-hidden="true" />
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
         )}
       </div>
     </li>
@@ -55,6 +65,7 @@ function TimelineSection({ label, icon: Icon, items, type }) {
               subtitle={type === 'education' ? item.qualification : item.organization}
               detail={type === 'education' ? item.detail : null}
               metrics={type === 'education' ? item.metrics : null}
+              points={type === 'work' ? item.points : null}
               period={item.period}
               isLast={index === items.length - 1}
             />
@@ -77,17 +88,17 @@ export default function Experience() {
       />
 
       <TimelineSection
-        label={education.label}
-        icon={IconGraduation}
-        items={education.items}
-        type="education"
-      />
-
-      <TimelineSection
         label={work.label}
         icon={IconBriefcase}
         items={work.items}
         type="work"
+      />
+
+      <TimelineSection
+        label={education.label}
+        icon={IconGraduation}
+        items={education.items}
+        type="education"
       />
     </Container>
   )

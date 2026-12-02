@@ -1,6 +1,6 @@
 {
   "title": "Awards",
-  "description": "",
+  "description": "Dean's commendation in every semester since 2025, Best Interdisciplinary at the QUT AIML Hackathon, and the Potential Solution Award for SwapGap at the Queensland state round.",
   "awards": [
     {
       "id":"qut-deans-commendation-2026s1",
@@ -15,6 +15,13 @@
       "year": 2026,
       "body": "AIML Hackathon",
       "image": "best_interdisciplinary.jpeg"
+    },
+    {
+      "id": "swapgap-qld-state",
+      "title": "Potential Solution Award, QLD State Round",
+      "year": 2026,
+      "body": "Awarded for SwapGap, an AI triage tool that routes a student's misconception through a peer check or on to Student Success.",
+      "image": "Potential Solution Award.jpg"
     },
     {
       "id": "qut-deans-commendation-s2",
