@@ -1,10 +1,17 @@
 {
-    "id": "my-project",
-    "title": "Football Fantasy",
-    "year": 2025,
-    "category": "Software",
-    "description": "A football chatbot built with React and FastAPI. Questions are answered from a football database through the OpenAI API.",
-    "tags": ["React", "FastAPI", "OpenAI API"],
-    "url": "https://github.com/volam1311/Football-Fantasy"
-  }
-  
+  "id": "football-fantasy",
+  "title": "Football Fantasy",
+  "year": 2025,
+  "categories": [
+    "Full-stack",
+    "AI"
+  ],
+  "description": "A football chatbot built with React and FastAPI. Questions are answered from a football database through the OpenAI API.",
+  "tags": [
+    "React",
+    "FastAPI",
+    "OpenAI API"
+  ],
+  "url": "https://github.com/volam1311/Football-Fantasy",
+  "order": 6
+}

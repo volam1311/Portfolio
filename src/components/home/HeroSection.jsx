@@ -27,7 +27,7 @@ export default function HeroSection({ hero }) {
           />
           <img
             src={getPortraitUrl(hero.portrait)}
-            alt=""
+            alt="Portrait of Phuc Lam Vo"
             className="relative aspect-3/4 w-full rounded-2xl border border-border bg-surface object-cover shadow-[0_0_0_1px_rgba(0,0,0,0.03)]"
           />
         </div>

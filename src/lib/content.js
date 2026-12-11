@@ -23,28 +23,21 @@ export function getExperience() {
   return experience
 }
 
-const projectRank = {
-  'movie-analysis': 0,
-  neurovox: 1,
-  swapgap: 2,
-  'personality-quest': 3,
-  cracked: 4,
-  edutrack: 5,
-  'my-project': 6,
-}
-
 export function getProjects() {
   return Object.entries(projectModules)
     .filter(([path]) => !path.includes('_template'))
     .map(([, mod]) => mod.default ?? mod)
-    .sort(
-      (a, b) =>
-        b.year - a.year || (projectRank[a.id] ?? 99) - (projectRank[b.id] ?? 99),
-    )
+    .sort((a, b) => b.year - a.year || (a.order ?? 99) - (b.order ?? 99))
+}
+
+export function getFeaturedProjects() {
+  return getProjects()
+    .filter((p) => p.featured)
+    .sort((a, b) => (a.order ?? 99) - (b.order ?? 99))
 }
 
 export function getProjectCategories() {
-  const categories = [...new Set(getProjects().map((p) => p.category))]
+  const categories = [...new Set(getProjects().flatMap((p) => p.categories))]
   return categories.sort()
 }
 

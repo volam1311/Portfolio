@@ -1,4 +1,4 @@
-import { getAwards, getAwardImageUrl } from '../lib/content'
+import { getSite, getAwards, getAwardImageUrl } from '../lib/content'
 import Container from '../components/ui/Container'
 import PageHero from '../components/ui/PageHero'
 
@@ -33,7 +33,9 @@ function AwardShowcase({ award, reverse = false }) {
         <div className="rounded-2xl border border-border bg-surface/80 p-6 backdrop-blur-sm sm:p-8">
           <img
             src={getAwardImageUrl(award.image)}
-            alt={award.title}
+            alt={`Certificate: ${award.title}`}
+            loading="lazy"
+            decoding="async"
             className="mx-auto aspect-3/4 w-full object-contain"
           />
         </div>
@@ -49,6 +51,7 @@ export default function Awards() {
 
   return (
     <Container className="pb-16 md:pb-20">
+      <title>{`Awards | ${getSite().name}`}</title>
       <PageHero label={label} title={title} description={description}>
         <div className="mt-8 border-t border-border pt-6">
           <span className="font-mono text-xs text-subtle">

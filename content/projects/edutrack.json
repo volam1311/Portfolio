@@ -1,10 +1,19 @@
 {
-    "id": "edutrack",
-    "title": "EduTrack",
-    "year": 2026,
-    "category": "Software",
-    "description": "Parents follow a child's progress and teachers send updates back, in a React and FastAPI app on PostgreSQL, with the CurricuLLM API.",
-    "tags": ["React", "FastAPI", "PostgreSQL","CurricuLLM API"],
-    "url": "https://github.com/VAHPEM/AI_Parent-Teacher_Bridge/tree/main",
-    "work": "https://canva.link/exskjubokx5jnwj"
-  }
+  "id": "edutrack",
+  "title": "EduTrack",
+  "year": 2026,
+  "categories": [
+    "Full-stack",
+    "AI"
+  ],
+  "description": "Parents follow a child's progress and teachers send updates back, in a React and FastAPI app on PostgreSQL, with the CurricuLLM API.",
+  "tags": [
+    "React",
+    "FastAPI",
+    "PostgreSQL",
+    "CurricuLLM API"
+  ],
+  "url": "https://github.com/VAHPEM/AI_Parent-Teacher_Bridge/tree/main",
+  "work": "https://canva.link/exskjubokx5jnwj",
+  "order": 5
+}

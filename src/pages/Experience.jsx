@@ -82,6 +82,7 @@ export default function Experience() {
 
   return (
     <Container className="pb-16 md:pb-20">
+      <title>{`Experience | ${getSite().name}`}</title>
       <PageHero
         title={pages.experience.title}
         description={pages.experience.description}

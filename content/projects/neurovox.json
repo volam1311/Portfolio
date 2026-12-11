@@ -1,11 +1,22 @@
 {
-    "id": "neurovox",
-    "title": "NeuroVox",
-    "year": 2026,
-    "category": "Software",
-    "description": "Stroke patients type by webcam eye-tracking, and an OpenAI model predicts and expands the intended message. Best Interdisciplinary Award at the QUT AIML Hackathon 2026.",
-    "tags": ["Python", "MediaPipe", "Numpy","Scikit-learn","OpenCV","OpenAI API"],
-    "url": "https://github.com/volam1311/Neurovox",
-    "work": "https://canva.link/q6hwyemjvw6bw3t"
-  }
-  
+  "id": "neurovox",
+  "title": "NeuroVox",
+  "year": 2026,
+  "categories": [
+    "Software",
+    "AI"
+  ],
+  "description": "Stroke patients type by webcam eye-tracking, and an OpenAI model predicts and expands the intended message. Best Interdisciplinary Award at the QUT AIML Hackathon 2026.",
+  "tags": [
+    "Python",
+    "MediaPipe",
+    "NumPy",
+    "scikit-learn",
+    "OpenCV",
+    "OpenAI API"
+  ],
+  "url": "https://github.com/volam1311/Neurovox",
+  "work": "https://canva.link/q6hwyemjvw6bw3t",
+  "order": 1,
+  "featured": true
+}

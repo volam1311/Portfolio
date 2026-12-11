@@ -5,6 +5,7 @@ import Projects from './pages/Projects'
 import Experience from './pages/Experience'
 import Awards from './pages/Awards'
 import Contact from './pages/Contact'
+import NotFound from './pages/NotFound'
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
         <Route path="experience" element={<Experience />} />
         <Route path="awards" element={<Awards />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
   )

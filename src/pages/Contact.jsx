@@ -25,6 +25,7 @@ export default function Contact() {
 
   return (
     <Container className="pb-16 md:pb-20">
+      <title>{`Contact | ${getSite().name}`}</title>
       <PageHero
         title={pages.contact.title}
         description={pages.contact.description}

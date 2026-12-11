@@ -2,9 +2,21 @@
   "id": "movie-analysis",
   "title": "Movie Analysis Pipeline",
   "year": 2026,
-  "category": "Data Engineering",
+  "categories": [
+    "Data Engineering"
+  ],
   "description": "An ELT pipeline for TMDB movies: extract into a DuckDB warehouse, model a tested star schema with dbt, and publish gold tables to Databricks for a Power BI dashboard. Orchestrated with Airflow locally and on a weekly GitHub Actions schedule.",
-  "tags": ["Python", "dbt", "DuckDB", "Databricks", "Airflow", "Docker", "Power BI"],
+  "tags": [
+    "Python",
+    "dbt",
+    "DuckDB",
+    "Databricks",
+    "Airflow",
+    "Docker",
+    "Power BI"
+  ],
   "url": "https://github.com/volam1311/Movie-Analysis",
-  "work": "https://app.powerbi.com/view?r=eyJrIjoiY2UyYzdlYjMtZWRmMy00ZTU4LTgyZTEtZjM1YWY1MTcwNmUxIiwidCI6ImVhNWI1ODBhLTIzMmEtNGUwNy05ZTJkLThjNjIwMGMxZDVmNCJ9"
+  "work": "https://app.powerbi.com/view?r=eyJrIjoiY2UyYzdlYjMtZWRmMy00ZTU4LTgyZTEtZjM1YWY1MTcwNmUxIiwidCI6ImVhNWI1ODBhLTIzMmEtNGUwNy05ZTJkLThjNjIwMGMxZDVmNCJ9",
+  "order": 0,
+  "featured": true
 }
