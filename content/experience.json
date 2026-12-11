@@ -8,7 +8,7 @@
         "period": "2025–Present",
         "qualification": "Bachelor of IT",
         "detail": "Major in Computer Science, Data Science",
-        "metrics": "GPA: 6.94/7"
+        "metrics": "GPA: 6.938/7 | WAM: 90.625/100"
       }
     ]
   },
@@ -18,7 +18,7 @@
       {
         "id": "myres",
         "role": "Undergraduate Researcher",
-        "organization": "Queensland University of Technology, MY-RES",
+        "organization": "Queensland University of Technology, MYRES 2026",
         "period": "June 2026 – August 2026",
         "points": [
           "Forecasted standardized mortality ratios in R on a 15-year, 220-site ICU dataset (2M+ observations), comparing ARIMA, Prophet, and ETS with cross-validation.",
@@ -27,9 +27,9 @@
         ]
       },
       {
-        "id": "research-student",
-        "role": "Undergraduate Researcher, Statistical Modelling",
-        "organization": "Queensland University of Technology",
+        "id": "vres",
+        "role": "Undergraduate Researcher",
+        "organization": "Queensland University of Technology, VRES 2025",
         "period": "October 2025 – February 2026",
         "points": [
           "Standardised MATLAB processing and model evaluation so the same checks could run across 50+ datasets.",
